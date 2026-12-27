@@ -1,2 +1,2 @@
-Check PSF_Model.pdf
+PSF_Model.pdf
 
